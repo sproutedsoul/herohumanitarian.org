@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hero Humanitarian is in early planning for peaceful, farm-based respite retreats in the Tryon and Polk County, North Carolina foothills for families of children living with serious or chronic illness.">
+  <meta name="theme-color" content="#243832">
+  <title>Hero Humanitarian — Farm-Based Family Respite (Early Planning)</title>
+  <!-- Local draft for review only. Not published. -->
+  <style>
+    :root {
+      --oat: #F7F5F0;
+      --oat-deep: #EFEBE2;
+      --paper: #FCFBF8;
+      --slate: #3D5A6C;
+      --slate-soft: #5C7686;
+      --cedar: #243832;
+      --cedar-deep: #1B2B26;
+      --clay: #9E6B52;
+      --clay-deep: #7A4F3A;
+      --ink: #243832;
+      --ink-soft: #3E524B;
+      --line: #DCD6C9;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+      --sans: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --measure: 68ch;
+      --wrap: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    body {
+      margin: 0;
+      background: var(--oat);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img, svg { max-width: 100%; height: auto; display: block; }
+
+    a { color: var(--slate); text-underline-offset: 0.18em; }
+    a:hover { color: var(--cedar); }
+    :focus-visible { outline: 3px solid var(--clay-deep); outline-offset: 3px; border-radius: 2px; }
+
+    .skip {
+      position: absolute; left: -9999px; top: 0;
+      background: var(--cedar); color: var(--oat);
+      padding: 0.75rem 1rem; z-index: 10;
+    }
+    .skip:focus { left: 0.5rem; top: 0.5rem; }
+
+    .wrap { width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; }
+
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.18; color: var(--cedar); margin: 0; letter-spacing: -0.005em; }
+    h1 { font-size: clamp(2.25rem, 1.4rem + 3.4vw, 4rem); }
+    h2 { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem); }
+    h3 { font-size: 1.3rem; line-height: 1.3; }
+    p { margin: 0 0 1.1rem; }
+    p:last-child { margin-bottom: 0; }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 0.55rem;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--clay-deep);
+    }
+    .eyebrow::before { content: ""; width: 1.75rem; height: 1px; background: var(--clay); }
+
+    /* Header */
+    .site-header { border-bottom: 1px solid var(--line); background: var(--oat); }
+    .site-header .wrap {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      padding-block: 1.1rem; flex-wrap: wrap;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.7rem; text-decoration: none; color: var(--cedar); }
+    .brand-mark { width: 34px; height: 34px; flex: none; }
+    .brand-name { font-family: var(--serif); font-size: 1.35rem; letter-spacing: 0.01em; }
+    .nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; }
+    .nav a {
+      color: var(--ink-soft); text-decoration: none; font-size: 0.95rem;
+      padding: 0.35rem 0; border-bottom: 1px solid transparent;
+    }
+    .nav a:hover { color: var(--cedar); border-bottom-color: var(--clay); }
+
+    /* Hero */
+    .hero { position: relative; background: var(--cedar); color: #F3F0E8; overflow: hidden; }
+    .hero .wrap {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: clamp(2rem, 5vw, 4.5rem); align-items: center;
+      padding-block: clamp(3.5rem, 8vw, 6.5rem);
+    }
+    .hero h1 { color: #FBF9F4; max-width: 16ch; }
+    .hero .lede { font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem); color: #E4E0D6; max-width: 54ch; margin-top: 1.5rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      border: 1px solid rgba(243, 240, 232, 0.45); border-radius: 999px;
+      padding: 0.35rem 0.9rem; margin-bottom: 1.6rem;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #F3F0E8;
+    }
+    .badge::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: #D9A98F; }
+    .hero-place { margin-top: 1.75rem; color: #CFD8D3; font-size: 0.98rem; letter-spacing: 0.02em; }
+    .hero-art { justify-self: center; width: min(100%, 380px); }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 0.8rem 1.6rem; margin-top: 2rem; }
+    .hero-links a { color: #FBF9F4; font-weight: 600; text-decoration-thickness: 1px; }
+    .hero-links a:hover { color: #F1D9CC; }
+
+    /* Status notice */
+    .status { background: var(--oat-deep); border-bottom: 1px solid var(--line); }
+    .status .wrap { padding-block: 1.4rem; }
+    .status-box {
+      display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start;
+      background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--slate);
+      border-radius: 6px; padding: 1.1rem 1.3rem;
+    }
+    .status-box svg { width: 24px; height: 24px; margin-top: 0.2rem; }
+    .status-box p { color: var(--ink); font-size: 1rem; }
+    .status-box strong { color: var(--cedar); }
+
+    /* Sections */
+    section.block { padding-block: clamp(3.25rem, 7vw, 5.5rem); }
+    section.block + section.block { border-top: 1px solid var(--line); }
+    .section-head { max-width: var(--measure); margin-bottom: clamp(1.75rem, 4vw, 2.75rem); }
+    .section-head h2 { margin-top: 0.8rem; }
+    .section-head p { margin-top: 1.1rem; color: var(--ink-soft); font-size: 1.1rem; }
+
+    .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+    .prose { max-width: var(--measure); }
+
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; list-style: none; padding: 0; margin: 0; }
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
+      padding: 1.6rem 1.5rem 1.7rem;
+    }
+    .card .icon { width: 40px; height: 40px; margin-bottom: 1.1rem; }
+    .card h3 { margin-bottom: 0.6rem; }
+    .card p { color: var(--ink-soft); font-size: 1rem; }
+
+    .note {
+      margin-top: 2rem; padding: 1rem 1.25rem;
+      border-left: 3px solid var(--clay); background: var(--oat-deep);
+      color: var(--ink-soft); font-size: 0.98rem; border-radius: 0 6px 6px 0;
+      max-width: var(--measure);
+    }
+
+    /* Envision list */
+    .envision { background: var(--paper); }
+    .feature-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; }
+    .feature-list li {
+      display: grid; grid-template-columns: 2.25rem 1fr; gap: 1rem;
+      padding: 1.25rem 0; border-top: 1px solid var(--line);
+    }
+    .feature-list li:last-child { border-bottom: 1px solid var(--line); }
+    .feature-list .num { font-family: var(--serif); font-size: 1.35rem; color: var(--clay-deep); line-height: 1.3; }
+    .feature-list h3 { font-size: 1.2rem; margin-bottom: 0.3rem; }
+    .feature-list p { color: var(--ink-soft); }
+
+    /* Roadmap */
+    .roadmap { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; counter-reset: step; }
+    .roadmap li {
+      counter-increment: step;
+      display: grid; grid-template-columns: 3rem 1fr; gap: 1.1rem; align-items: start;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
+      padding: 1.3rem 1.4rem;
+    }
+    .roadmap li::before {
+      content: counter(step);
+      width: 2.6rem; height: 2.6rem; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--slate); color: #FBF9F4;
+      font-family: var(--serif); font-size: 1.2rem;
+    }
+    .roadmap h3 { font-size: 1.2rem; margin-bottom: 0.3rem; }
+    .roadmap p { color: var(--ink-soft); }
+    .tag {
+      display: inline-block; margin-left: 0.5rem; vertical-align: middle;
+      font-family: var(--sans); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--slate); border: 1px solid var(--slate-soft); border-radius: 999px; padding: 0.12rem 0.6rem;
+    }
+
+    /* Community */
+    .community { background: var(--slate); color: #F1EFE9; }
+    .community h2 { color: #FBF9F4; }
+    .community .eyebrow { color: #F1D9CC; }
+    .community .eyebrow::before { background: #D9A98F; }
+    .community .section-head p { color: #E3E8EA; }
+    .partner-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; list-style: none; padding: 0; margin: 0; }
+    .partner-grid li {
+      border: 1px solid rgba(241, 239, 233, 0.28); border-radius: 10px; padding: 1.3rem 1.4rem;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .partner-grid h3 { color: #FBF9F4; font-size: 1.2rem; margin-bottom: 0.4rem; }
+    .partner-grid p { color: #E3E8EA; }
+    .community .contact { margin-top: 2rem; color: #E3E8EA; }
+    .community a { color: #FBF9F4; }
+
+    /* Footer */
+    .site-footer { background: var(--cedar-deep); color: #D8D5CC; padding-block: 3rem 2.25rem; font-size: 0.95rem; }
+    .site-footer .brand-name { color: #FBF9F4; }
+    .footer-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 2rem 3rem; }
+    .site-footer h2 { color: #FBF9F4; font-size: 1.05rem; font-family: var(--sans); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.8rem; }
+    .disclaimer p { margin-bottom: 0.8rem; }
+    .footer-bottom { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid rgba(216, 213, 204, 0.22); color: #BFC4BE; font-size: 0.88rem; }
+
+    @media (max-width: 900px) {
+      .hero .wrap { grid-template-columns: 1fr; }
+      .hero-art { justify-self: start; width: min(100%, 300px); order: -1; }
+      .split { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .wrap { width: min(100% - 2rem, var(--wrap)); }
+      .partner-grid { grid-template-columns: 1fr; }
+      .site-header .wrap { align-items: flex-start; flex-direction: column; }
+      .status-box { grid-template-columns: 1fr; }
+      .roadmap li { grid-template-columns: 2.6rem 1fr; padding: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Hero Humanitarian, back to top">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="19" fill="#243832"/>
+          <path d="M8 27c4-1 7-4 9-8 1.5-3 2-6 3-9 1 3 1.5 6 3 9 2 4 5 7 9 8" fill="none" stroke="#D9A98F" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M6 30.5c4.5 1.6 9.5 2.3 14 2.3s9.5-.7 14-2.3" fill="none" stroke="#F3F0E8" stroke-width="1.4" stroke-linecap="round"/>
+          <circle cx="20" cy="9" r="2" fill="#F3F0E8"/>
+        </svg>
+        <span class="brand-name">Hero Humanitarian</span>
+      </a>
+      <nav class="nav" aria-label="Page sections">
+        <a href="#why">Why farm respite</a>
+        <a href="#stay">A respite stay</a>
+        <a href="#now">Where we are</a>
+        <a href="#community">Community</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="top" class="hero">
+      <div class="wrap">
+        <div>
+          <p class="badge">Early planning &middot; Pilot stage</p>
+          <h1>A quiet place for families to rest, together.</h1>
+          <p class="lede">Hero Humanitarian is planning peaceful, farm-based respite retreats in the foothills of Tryon and Polk County, North Carolina, for families of children living with serious or chronic illness.</p>
+          <div class="hero-links">
+            <a href="#stay">See what a stay envisions</a>
+            <a href="#now">Where we are right now</a>
+          </div>
+          <p class="hero-place">Tryon &amp; Polk County, North Carolina</p>
+        </div>
+        <svg class="hero-art" viewBox="0 0 380 320" role="img" aria-label="Illustration of soft rolling foothills beneath a rising sun">
+          <circle cx="190" cy="150" r="62" fill="#D9A98F" opacity="0.85"/>
+          <path d="M0 215c55-38 100-52 150-40 42 10 70 34 112 30 46-4 76-34 118-30v145H0z" fill="#3D5A6C" opacity="0.55"/>
+          <path d="M0 250c60-30 118-34 170-18 50 15 84 30 130 22 34-6 56-20 80-26v92H0z" fill="#1B2B26" opacity="0.75"/>
+          <path d="M0 285c70-18 140-20 210-8 60 10 110 8 170-6v49H0z" fill="#16241F"/>
+          <path d="M40 236c0-22 6-40 14-52 8 12 14 30 14 52" fill="none" stroke="#F3F0E8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+          <path d="M312 214c0-18 5-33 11-43 7 10 11 25 11 43" fill="none" stroke="#F3F0E8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        </svg>
+      </div>
+    </div>
+
+    <aside class="status" aria-label="Organization status">
+      <div class="wrap">
+        <div class="status-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#3D5A6C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9.5"/>
+            <path d="M12 11v5.5"/>
+            <circle cx="12" cy="7.6" r="0.6" fill="#3D5A6C"/>
+          </svg>
+          <p><strong>A note on where we are:</strong> Hero Humanitarian is in early planning and pilot development. It is <strong>not yet a 501(c)(3) tax-exempt organization</strong> and is <strong>not soliciting or accepting donations at this time</strong>. No retreats are scheduled yet.</p>
+        </div>
+      </div>
+    </aside>
+
+    <section id="why" class="block" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Why farm-based respite</span>
+          <h2 id="why-title">Room to breathe, at a family's own pace</h2>
+          <p>When a child is living with a serious or chronic illness, the whole family carries the weight of appointments, routines, and worry. Parents, siblings, and caregivers rarely get unhurried time together.</p>
+        </div>
+        <ul class="cards">
+          <li class="card">
+            <svg class="icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false" fill="none" stroke="#3D5A6C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 28c6-8 11-12 16-12s10 4 16 12"/>
+              <path d="M4 33h32"/>
+              <circle cx="20" cy="10" r="4"/>
+            </svg>
+            <h3>Open land and quiet</h3>
+            <p>A working farm setting offers open sky, gentle paths, and the steady rhythm of animals and seasons, away from waiting rooms and busy schedules.</p>
+          </li>
+          <li class="card">
+            <svg class="icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false" fill="none" stroke="#3D5A6C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="14" cy="15" r="5"/>
+              <circle cx="27" cy="17" r="4"/>
+              <path d="M5 33c1-6 5-9 9-9s8 3 9 9"/>
+              <path d="M23 33c.6-4.5 3-7 6-7s5.4 2.5 6 7"/>
+            </svg>
+            <h3>Time together as a family</h3>
+            <p>The vision is time set aside for the whole family, including siblings, so everyone can simply be together without a packed agenda.</p>
+          </li>
+          <li class="card">
+            <svg class="icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false" fill="none" stroke="#3D5A6C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 34V18"/>
+              <path d="M20 22c-6 0-10-4-10-10 6 0 10 4 10 10z"/>
+              <path d="M20 26c6 0 10-4 10-10-6 0-10 4-10 10z"/>
+              <path d="M10 34h20"/>
+            </svg>
+            <h3>Rooted in the foothills</h3>
+            <p>The Tryon and Polk County foothills are known for rolling farmland and a slower pace, a fitting home for a place built around rest.</p>
+          </li>
+        </ul>
+        <p class="note">Farm-based respite is meant as rest and time together. It is not medical care, therapy, or treatment, and it is not a substitute for a family's own care team.</p>
+      </div>
+    </section>
+
+    <section id="stay" class="block envision" aria-labelledby="stay-title">
+      <div class="wrap split">
+        <div class="section-head">
+          <span class="eyebrow">What a respite stay envisions</span>
+          <h2 id="stay-title">A calm farm sanctuary, shaped around each family</h2>
+          <p>These are the hopes guiding the planning. Details will take shape as land, partners, and pilot plans come together, and they may change along the way.</p>
+        </div>
+        <ol class="feature-list">
+          <li>
+            <span class="num" aria-hidden="true">01</span>
+            <div>
+              <h3>Quiet and unhurried</h3>
+              <p>Days with space to rest, walk, sit outside, and enjoy simple time together, with no pressure to fill every hour.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">02</span>
+            <div>
+              <h3>Family-paced</h3>
+              <p>A stay planned around each family's routines and energy, so the schedule follows the family rather than the other way around.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">03</span>
+            <div>
+              <h3>Accessible by design</h3>
+              <p>Planning with accessibility in mind from the start, so families with mobility, sensory, or care needs can feel welcome and comfortable.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">04</span>
+            <div>
+              <h3>A farm sanctuary</h3>
+              <p>Gardens, pastures, and quiet corners of a farm, cared for as a peaceful setting for families.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="now" class="block" aria-labelledby="now-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Where we are right now</span>
+          <h2 id="now-title">Early planning, shared openly</h2>
+          <p>Hero Humanitarian is at the beginning. Here is the path we are working through, without set dates, because each step depends on the one before it.</p>
+        </div>
+        <ol class="roadmap">
+          <li>
+            <div>
+              <h3>Listening and learning <span class="tag">Underway</span></h3>
+              <p>Learning from families, local farms, and community organizations in the Tryon and Polk County area about what a restful retreat would need.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Finding the right foundation</h3>
+              <p>Deciding the right organizational path for a charitable effort like this, carefully and in the right order.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Identifying land for a pilot</h3>
+              <p>Looking for borrowed or rented local farmland that could host small pilot retreats.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Small pilot retreats</h3>
+              <p>When the earlier steps are in place, hosting a small number of pilot stays and listening closely to the families who take part.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="community" class="block community" aria-labelledby="community-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Community &amp; future partners</span>
+          <h2 id="community-title">Built with the community around it</h2>
+          <p>A place like this depends on neighbors who know the land and families who know the need. As planning continues, Hero Humanitarian hopes to learn alongside:</p>
+        </div>
+        <ul class="partner-grid">
+          <li>
+            <h3>Local farms and landowners</h3>
+            <p>People who care for farmland in the foothills and may be open to sharing space for future pilot retreats.</p>
+          </li>
+          <li>
+            <h3>Families and caregivers</h3>
+            <p>Parents, siblings, and caregivers whose experience can help shape what a truly restful stay looks like.</p>
+          </li>
+          <li>
+            <h3>Community organizations</h3>
+            <p>Local groups that support families and rural communities across Tryon and Polk County.</p>
+          </li>
+          <li>
+            <h3>Land and conservation stewards</h3>
+            <p>Organizations that help protect working farmland and open space in western North Carolina.</p>
+          </li>
+        </ul>
+        <p class="contact">Contact details coming soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name">Hero Humanitarian</span>
+          <p style="margin-top:0.6rem;">Farm-based family respite<br>Tryon &amp; Polk County, North Carolina</p>
+        </div>
+        <div class="disclaimer">
+          <h2>Status &amp; disclosure</h2>
+          <p>Hero Humanitarian is in early planning and pilot development. It is not yet a 501(c)(3) tax-exempt organization and is not soliciting or accepting donations at this time.</p>
+          <p>The retreats described on this page are a vision in planning. No retreats, dates, or locations have been confirmed. Nothing on this page is medical advice.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Hero Humanitarian. Early planning.</p>
+    </div>
+  </footer>
+</body>
+</html>
